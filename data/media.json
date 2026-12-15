@@ -1,5 +1,97 @@
 [
   {
+    "title": "Российские инструменты геймдева востребованы за пределами индустрии",
+    "url": "https://rg.ru/2026/12/10/vyshli-v-svet.html",
+    "venue": "Российская газета — государственное федеральное СМИ",
+    "date": "Dec 10, 2026",
+    "author": "Денис Гонтарь",
+    "type": "expert_quote",
+    "added": "2026-12-15"
+  },
+  {
+    "title": "Рынок труда в России (ИТ и телеком): сокращение числа вакансий на треть и околонулевой рост зарплат",
+    "url": "https://www.tadviser.ru/index.php/%D0%A1%D1%82%D0%B0%D1%82%D1%8C%D1%8F:%D0%A0%D1%8B%D0%BD%D0%BE%D0%BA_%D1%82%D1%80%D1%83%D0%B4%D0%B0_%D0%B2_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8_%28%D0%98%D0%A2_%D0%B8_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%BE%D0%BC%29",
+    "venue": "TAdviser — #1 corporate IT portal in Russia",
+    "date": "Dec 11, 2026",
+    "author": null,
+    "type": "expert_quote",
+    "added": "2026-12-15"
+  },
+  {
+    "title": "Эксперт Рахматуллин предупредил о звонках мошенников голосами близких",
+    "url": "https://aif.ru/society/ekspert-rahmatullin-predupredil-o-zvonkah-moshennikov-golosami-blizkih",
+    "venue": "Аргументы и Факты (АиФ) — крупнейшее общественно-политическое СМИ",
+    "date": "Nov 24, 2026",
+    "author": "Никита Локтионов",
+    "type": "expert_quote",
+    "added": "2026-12-15",
+    "note": "Имя Тимура Рахматуллина в заголовке материала"
+  },
+  {
+    "title": "Beget — конца и края нет: эксперты рассказали бизнесу, как защититься от крупных сбоев на хостинге",
+    "url": "https://vc.ru/ai/3249988-beget-kak-zashhitit-biznes-ot-sboev-hostinga",
+    "venue": "vc.ru — ведущее российское медиа о технологиях и бизнесе",
+    "date": "Nov 11, 2026",
+    "author": "Raber Faber (Бизнес Журнал)",
+    "type": "expert_quote",
+    "added": "2026-12-15"
+  },
+  {
+    "title": "Тимур Рахматуллин: профессиональный путь бэкенд-разработчика",
+    "url": "https://link-files.ru/2026/11/29/timur-rahmatullin-professionalnyj-put-bjekend-razrabotchika/",
+    "venue": "Link-Files.ru — независимое профильное медиа",
+    "date": "Nov 29, 2026",
+    "author": null,
+    "type": "interview",
+    "added": "2026-12-15"
+  },
+  {
+    "title": "Мошенники подделывают голоса и лица для кражи денег",
+    "url": "https://riamo.ru/news/obschestvo/moshenniki-poddelyvajut-golosa-i-litsa-dlja-krazhi-deneg/",
+    "venue": "РИАМО — агентство Московской области",
+    "date": "Nov 5, 2026",
+    "author": "Марина Копсергенова",
+    "type": "expert_quote",
+    "added": "2026-12-15"
+  },
+  {
+    "title": "Искусственный интеллект стал оружием мошенников: как распознать поддельные голоса и видеозаписи",
+    "url": "https://nevgorod.ru/news/2026/11/5/1720802",
+    "venue": "Невгород (nevgorod.ru) — петербургское деловое СМИ",
+    "date": "Nov 5, 2026",
+    "author": "Анна Тарасова (АБН24)",
+    "type": "expert_quote",
+    "added": "2026-12-15"
+  },
+  {
+    "title": "Эксперт Рахматуллин предупредил о звонках мошенников голосами близких",
+    "url": "https://smi2.ru/article/192771696/story",
+    "venue": "СМИ2 — агрегатор новостных материалов",
+    "date": "Nov 24, 2026",
+    "author": null,
+    "type": "expert_quote",
+    "added": "2026-12-15",
+    "note": "Имя Тимура Рахматуллина в заголовке (перепечатка АиФ)"
+  },
+  {
+    "title": "Эксперт Рахматуллин предупредил о звонках мошенников голосами близких",
+    "url": "https://newsmi.ru/obshchestvo/ekspert-rahmatullin-predupredil-o-zvonkah-moshennikov-golosami-blizkih/",
+    "venue": "NewSmi — агрегатор новостей (перепечатка АиФ)",
+    "date": "Nov 24, 2026",
+    "author": null,
+    "type": "expert_quote",
+    "added": "2026-12-15"
+  },
+  {
+    "title": "Какие ошибки допускают российские ИТ-компании и лишаются льгот",
+    "url": "https://www.tadviser.ru/index.php/%D0%A1%D1%82%D0%B0%D1%82%D1%8C%D1%8F:%D0%90%D0%BA%D0%BA%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D0%B0%D1%86%D0%B8%D1%8F_%D0%98%D0%A2-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B9_%D0%B2_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8",
+    "venue": "TAdviser — #1 corporate IT portal in Russia",
+    "date": "Nov 2026",
+    "author": null,
+    "type": "expert_quote",
+    "added": "2026-12-15"
+  },
+  {
     "title": "Как выбор города в регионах влияет на развитие геймдев-студий",
     "url": "https://rg.ru/2026/12/10/piat-po-geografii.html",
     "venue": "Российская газета — государственное федеральное СМИ",
@@ -79,13 +171,34 @@
     "author": null,
     "type": "award_coverage",
     "coverage_links": [
-      {"name": "sostav.ru", "url": "https://www.sostav.ru/publication/tsifrorevolyutsiya-nazvany-laureaty-premii-digital-leaders-2023-64941.html"},
-      {"name": "dp.ru", "url": "https://www.dp.ru/a/2023/12/12/platforma-avito-stala-laureatom"},
-      {"name": "techinsider.ru", "url": "https://www.techinsider.ru/editorial/1624581-cifrorevolyuciya-nazvany-laureaty-premii-digital-leaders-2023/"},
-      {"name": "finam.ru", "url": "https://www.finam.ru/analysis/scsone016D2/"},
-      {"name": "ria.ru", "url": "https://ria.ru"},
-      {"name": "lenta.ru", "url": "https://lenta.ru"},
-      {"name": "radiokp.ru", "url": "https://radiokp.ru/znamenitosti/nid723095_au8118auauau_cifrorevolyuciya-nazvany-laureaty-premii-digital-leaders-2023"}
+      {
+        "name": "sostav.ru",
+        "url": "https://www.sostav.ru/publication/tsifrorevolyutsiya-nazvany-laureaty-premii-digital-leaders-2023-64941.html"
+      },
+      {
+        "name": "dp.ru",
+        "url": "https://www.dp.ru/a/2023/12/12/platforma-avito-stala-laureatom"
+      },
+      {
+        "name": "techinsider.ru",
+        "url": "https://www.techinsider.ru/editorial/1624581-cifrorevolyuciya-nazvany-laureaty-premii-digital-leaders-2023/"
+      },
+      {
+        "name": "finam.ru",
+        "url": "https://www.finam.ru/analysis/scsone016D2/"
+      },
+      {
+        "name": "ria.ru",
+        "url": "https://ria.ru"
+      },
+      {
+        "name": "lenta.ru",
+        "url": "https://lenta.ru"
+      },
+      {
+        "name": "radiokp.ru",
+        "url": "https://radiokp.ru/znamenitosti/nid723095_au8118auauau_cifrorevolyuciya-nazvany-laureaty-premii-digital-leaders-2023"
+      }
     ],
     "added": "2026-09-17"
   },
@@ -97,10 +210,22 @@
     "author": null,
     "type": "award_coverage",
     "coverage_links": [
-      {"name": "spb.aif.ru", "url": "https://spb.aif.ru"},
-      {"name": "rbc.ru", "url": "https://companies.rbc.ru"},
-      {"name": "rambler.ru", "url": "https://news.rambler.ru"},
-      {"name": "tpprf.ru", "url": "https://news.tpprf.ru"}
+      {
+        "name": "spb.aif.ru",
+        "url": "https://spb.aif.ru"
+      },
+      {
+        "name": "rbc.ru",
+        "url": "https://companies.rbc.ru"
+      },
+      {
+        "name": "rambler.ru",
+        "url": "https://news.rambler.ru"
+      },
+      {
+        "name": "tpprf.ru",
+        "url": "https://news.tpprf.ru"
+      }
     ],
     "added": "2026-09-17"
   },
@@ -112,8 +237,14 @@
     "author": null,
     "type": "award_coverage",
     "coverage_links": [
-      {"name": "astanahub.com", "url": "https://astanahub.com/en/event/mezhdunarodnye-khakatony-ot-hackathon-raptors/"},
-      {"name": "raptors.dev", "url": "https://www.raptors.dev/project/interactive-educational-game-for-myap-ing"}
+      {
+        "name": "astanahub.com",
+        "url": "https://astanahub.com/en/event/mezhdunarodnye-khakatony-ot-hackathon-raptors/"
+      },
+      {
+        "name": "raptors.dev",
+        "url": "https://www.raptors.dev/project/interactive-educational-game-for-myap-ing"
+      }
     ],
     "added": "2026-09-17"
   },
@@ -125,10 +256,22 @@
     "author": null,
     "type": "award_coverage",
     "coverage_links": [
-      {"name": "khaleejtimes.com", "url": "https://www.khaleejtimes.com/kt-network/association-of-it-experts-announces-aitex-summit-fall-2025-focused-on-deployable-ai-solutions"},
-      {"name": "techbullion.com", "url": "https://techbullion.com/aitex-summit-fall-2025-hackathon-where-real-world-ai-was-put-to-the-test-and-delivered/"},
-      {"name": "aitex.tech", "url": "https://aitex.tech/tpost/6ay2xff4r1-aitex-summit-fall-2025-results"},
-      {"name": "aitexsummit.com", "url": "https://aitexsummit.com/fall25/awards"}
+      {
+        "name": "khaleejtimes.com",
+        "url": "https://www.khaleejtimes.com/kt-network/association-of-it-experts-announces-aitex-summit-fall-2025-focused-on-deployable-ai-solutions"
+      },
+      {
+        "name": "techbullion.com",
+        "url": "https://techbullion.com/aitex-summit-fall-2025-hackathon-where-real-world-ai-was-put-to-the-test-and-delivered/"
+      },
+      {
+        "name": "aitex.tech",
+        "url": "https://aitex.tech/tpost/6ay2xff4r1-aitex-summit-fall-2025-results"
+      },
+      {
+        "name": "aitexsummit.com",
+        "url": "https://aitexsummit.com/fall25/awards"
+      }
     ],
     "added": "2026-11-16"
   },
