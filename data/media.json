@@ -1,5 +1,15 @@
 [
   {
+    "title": "Кибербезопасность промышленного предприятия: как цех работает без сети и облака",
+    "url": "https://indpages.ru/safe/czeh-ne-dolzhenzhdat-pochtu-ps6-26/",
+    "venue": "Промышленные страницы (indpages.ru) — отраслевое B2B-издание для промышленности",
+    "date": "Dec 22, 2026",
+    "author": "Редакция Промышленные страницы",
+    "type": "expert_quote",
+    "added": "2026-12-22",
+    "note": "Экспертный комментарий Тимура Рахматуллина (старший инженер-программист MyTona) о техниках построения устойчивых систем: «автоматический выключатель» (circuit breaker) и «переборка» (bulkhead pattern) — для изоляции сбоев при кибератаках на промышленные цеха."
+  },
+  {
     "title": "Резерв мощностей в ЦОДах: новая зона риска для ИБ бизнеса",
     "url": "https://securitymedia.org/info/rezerv-moshchnostey-v-tsodakh-novaya-zona-riska-dlya-ib-biznesa.html",
     "venue": "SecurityMedia (securitymedia.org) — специализированное издание по информационной безопасности",
